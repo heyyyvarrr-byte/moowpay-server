@@ -1,0 +1,13 @@
+{
+  "name": "moowpay-demo-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend tipis untuk demo deposit MOOWPAY Gateway (QRIS/GoPay/ShopeePay)",
+  "main": "moowpay-server.js",
+  "scripts": {
+    "start": "node moowpay-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
